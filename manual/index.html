@@ -174,6 +174,8 @@
     .two .device{max-width:100%;}
     .two .device.portrait{max-width:215px;}
     .sheetshot{max-width:260px;}
+    /* a tall Settings picture is made narrow enough to fit on one page: if it can't, the picture moves to the next page and its lettered marks stay behind */
+    .sheetshot[style*="--ar"]{max-width:min(260px, calc(9.3in / var(--ar)));}
     .legend li{padding:7px 10px;font-size:11pt;}
     .phone{max-width:250px;}
     .phone .scr{min-height:280px;}
@@ -717,7 +719,7 @@
   <div class="hold"><span class="g">⚙</span><div>Press and <u>hold</u> the ⚙ in the top-right corner<div class="timer">Keep your finger on it for 1 second, then let go</div></div></div>
   <div class="two">
     <div>
-      <div class="sheetshot"><img src="img/settings-top.webp" alt="Settings: staff tools, voices, speed, volume and loud voice"><span class="badge" style="left:97.33%;top:31.41%">A</span><span class="badge" style="left:97.33%;top:45.29%">B</span><span class="badge" style="left:97.33%;top:87.21%">C</span><span class="badge" style="left:97.33%;top:92.53%">D</span><span class="badge" style="left:97.33%;top:96.45%">E</span></div>
+      <div class="sheetshot" style="--ar:2.3800"><img src="img/settings-top.webp" alt="Settings: staff tools, voices, speed, volume and loud voice"><span class="badge" style="left:97.33%;top:31.41%">A</span><span class="badge" style="left:97.33%;top:45.29%">B</span><span class="badge" style="left:97.33%;top:87.21%">C</span><span class="badge" style="left:97.33%;top:92.53%">D</span><span class="badge" style="left:97.33%;top:96.45%">E</span></div>
     </div>
     <div>
       <ol class="legend">
@@ -742,7 +744,7 @@
   </table>
   <div class="two">
     <div>
-      <div class="sheetshot"><img src="img/settings-mid.webp" alt="Settings: pages, swiping, stickers, scanning, fun effects, reading, sentences, visits and screen"><span class="badge" style="left:97.33%;top:1.28%">F</span><span class="badge" style="left:97.33%;top:18.50%">G</span><span class="badge" style="left:97.33%;top:23.59%">H</span><span class="badge" style="left:97.33%;top:29.10%">I</span><span class="badge" style="left:97.33%;top:35.51%">J</span><span class="badge" style="left:97.33%;top:40.87%">K</span><span class="badge" style="left:97.33%;top:47.41%">L</span><span class="badge" style="left:97.33%;top:52.43%">M</span><span class="badge" style="left:97.33%;top:55.11%">N</span><span class="badge" style="left:97.33%;top:58.32%">O</span><span class="badge" style="left:97.33%;top:76.22%">P</span><span class="badge" style="left:97.33%;top:84.94%">Q</span></div>
+      <div class="sheetshot" style="--ar:4.3550"><img src="img/settings-mid.webp" alt="Settings: pages, swiping, stickers, scanning, fun effects, reading, sentences, visits and screen"><span class="badge" style="left:97.33%;top:1.28%">F</span><span class="badge" style="left:97.33%;top:18.50%">G</span><span class="badge" style="left:97.33%;top:23.59%">H</span><span class="badge" style="left:97.33%;top:29.10%">I</span><span class="badge" style="left:97.33%;top:35.51%">J</span><span class="badge" style="left:97.33%;top:40.87%">K</span><span class="badge" style="left:97.33%;top:47.41%">L</span><span class="badge" style="left:97.33%;top:52.43%">M</span><span class="badge" style="left:97.33%;top:55.11%">N</span><span class="badge" style="left:97.33%;top:58.32%">O</span><span class="badge" style="left:97.33%;top:76.22%">P</span><span class="badge" style="left:97.33%;top:84.94%">Q</span></div>
     </div>
     <div>
       <ol class="legend">
@@ -763,7 +765,7 @@
   </div>
   <div class="two">
     <div>
-      <div class="sheetshot"><img src="img/settings-bottom.webp" alt="Settings: photos and voices, backups, most-used pictures, today's list, status and updates"><span class="badge" style="left:97.33%;top:5.54%">R</span><span class="badge" style="left:97.33%;top:14.74%">S</span><span class="badge" style="left:97.33%;top:20.76%">T</span><span class="badge" style="left:97.33%;top:45.62%">U</span><span class="badge" style="left:97.33%;top:59.75%">V</span><span class="badge" style="left:97.33%;top:63.63%">W</span><span class="badge" style="left:97.33%;top:86.89%">X</span></div>
+      <div class="sheetshot" style="--ar:3.8399"><img src="img/settings-bottom.webp" alt="Settings: photos and voices, backups, most-used pictures, today's list, status and updates"><span class="badge" style="left:97.33%;top:5.54%">R</span><span class="badge" style="left:97.33%;top:14.74%">S</span><span class="badge" style="left:97.33%;top:20.76%">T</span><span class="badge" style="left:97.33%;top:45.62%">U</span><span class="badge" style="left:97.33%;top:59.75%">V</span><span class="badge" style="left:97.33%;top:63.63%">W</span><span class="badge" style="left:97.33%;top:86.89%">X</span></div>
     </div>
     <div>
       <ol class="legend">
